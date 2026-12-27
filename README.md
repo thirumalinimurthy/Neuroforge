@@ -1,4 +1,4 @@
-# NeuroForge
+ NeuroForge
 
 **Autonomous Algorithm Discovery and Evolution**
 
@@ -6,13 +6,13 @@ NeuroForge is a research prototype investigating whether evolutionary
 optimization can discover competitive classical machine-learning
 configurations under controlled computational budgets.
 
-## Research comparisons
+ Research comparisons
 
 - Evolutionary search
 - Random search
 - Standard configurations
 
-## Initial technology
+ Initial technology
 
 - Python 3.12
 - FastAPI
@@ -21,7 +21,7 @@ configurations under controlled computational budgets.
 - React / TypeScript / Vite
 - Three.js / React Three Fiber
 
-## Research principles
+Research principles
 
 - Reproducible experiments
 - Leakage-resistant evaluation
